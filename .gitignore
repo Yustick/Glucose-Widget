@@ -1,0 +1,27 @@
+# Віртуальне оточення (Virtual Environment)
+venv/
+.venv/
+env/
+
+# Кеш Python та скомпільовані файли
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файли конфігурацій та секрети (якщо з'являться)
+.env
+secret_key.txt
+config.private.json
+
+# Логи та системні файли
+*.log
+.DS_Store
+Thumbs.db
+
+# Папки середовищ розробки (IDE)
+.idea/
+.vscode/
+
+GlucoseToolbar/
+assets/
